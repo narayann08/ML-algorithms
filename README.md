@@ -1,4 +1,4 @@
-﻿# ML Practical — Semester 6
+﻿# ML Practical
 
 A collection of Machine Learning practicals covering data cleaning, regression, classification, clustering, image classification, statistics, EDA, and assignments — organized by topic.
 
