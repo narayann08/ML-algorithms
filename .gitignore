@@ -1,0 +1,22 @@
+﻿# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Scratch / draft files
+_scratch/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large image dataset - download separately
+05_image_classification/Fruits/
