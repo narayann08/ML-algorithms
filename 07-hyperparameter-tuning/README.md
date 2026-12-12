@@ -7,9 +7,9 @@ Finding the best settings for a model automatically instead of guessing.
 
 ## Notebooks
 
-| Notebook | What it covers |
-|----------|----------------|
-| [01_grid_and_random_search_iris.ipynb](01_grid_and_random_search_iris.ipynb) | GridSearchCV and RandomizedSearchCV on Iris |
+| Notebook | What it covers | Run |
+|----------|----------------|:---:|
+| [01_grid_and_random_search_iris.ipynb](01_grid_and_random_search_iris.ipynb) | GridSearchCV and RandomizedSearchCV on Iris | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/narayann08/ML-algorithms/blob/main/07-hyperparameter-tuning/01_grid_and_random_search_iris.ipynb) |
 
 More tuning examples on image data: [12-image-classification/04_fruits_lr_grid_random_search.ipynb](../12-image-classification/04_fruits_lr_grid_random_search.ipynb)
 

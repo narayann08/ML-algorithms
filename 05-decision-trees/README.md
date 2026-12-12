@@ -7,9 +7,9 @@ A model that makes predictions by asking a sequence of yes/no questions, which m
 
 ## Notebooks
 
-| Notebook | What it covers |
-|----------|----------------|
-| [01_decision_tree_iris.ipynb](01_decision_tree_iris.ipynb) | Training and visualizing a decision tree on Iris |
+| Notebook | What it covers | Run |
+|----------|----------------|:---:|
+| [01_decision_tree_iris.ipynb](01_decision_tree_iris.ipynb) | Training and visualizing a decision tree on Iris | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/narayann08/ML-algorithms/blob/main/05-decision-trees/01_decision_tree_iris.ipynb) |
 
 ## Next
 ➡️ [06 · Random Forest & Naive Bayes](../06-random-forest/)
