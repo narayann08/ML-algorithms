@@ -64,7 +64,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Notebooks read data from the shared [`datasets/`](datasets/) folder using relative paths, so run them from inside their own folder (Jupyter does this by default).
+Notebooks load their CSV / Excel data straight from this repository's [`datasets/`](datasets/) folder on GitHub, so they run anywhere (locally or in Google Colab) with no extra setup.
 
 Some image datasets are too large for GitHub. See [`datasets/README.md`](datasets/README.md) for where to download them and where to put them.
 

@@ -1,6 +1,6 @@
 # Datasets
 
-All tabular data used in this repository lives here, so each file is stored once and shared by every notebook that needs it. Notebooks load it with relative paths such as `../datasets/wine_quality.csv`.
+All tabular data used in this repository lives here, so each file is stored once and shared by every notebook that needs it. Notebooks load these files from their raw GitHub URLs (e.g. `https://raw.githubusercontent.com/narayann08/ML-algorithms/main/datasets/wine_quality.csv`), which is why they also work in Google Colab.
 
 ## Included
 
