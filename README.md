@@ -1,129 +1,93 @@
-﻿# ML Practical
+# Machine Learning Resources
 
-A collection of Machine Learning practicals covering data cleaning, regression, classification, clustering, image classification, statistics, EDA, and assignments — organized by topic.
+Free, beginner-friendly material for learning Machine Learning: **theory slides**, **hands-on Jupyter notebooks**, **datasets**, **end-to-end projects** and **practice questions**, arranged as a step-by-step learning path.
 
----
-
-## Folder Structure
-
-```
-.
-├── 01_data_cleaning/
-│   ├── sales_data_cleaning.ipynb        # Data wrangling on real-world Excel datasets
-│   └── data/
-│       ├── sales_data_2.xlsx
-│       ├── sales_data_3.xlsx
-│       ├── sales_data_4.xlsx
-│       ├── customers_details.xlsx
-│       ├── hospital_data.xlsx
-│       ├── medicine_data.xlsx
-│       └── invoices.xlsx
-│
-├── 02_regression/
-│   ├── linear_regression_wine_quality.ipynb       # Linear Regression on Wine Quality dataset
-│   ├── logistic_regression_titanic.ipynb          # Binary Logistic Regression on Titanic
-│   ├── logistic_regression_iris_binary.ipynb      # Logistic Regression on Iris (final version)
-│   ├── logistic_regression_iris_full.ipynb        # Logistic Regression on Iris (extended version)
-│   └── data/
-│       └── wine_quality.csv
-│
-├── 03_classification/
-│   ├── knn_iris.ipynb                     # K-Nearest Neighbours on Iris
-│   ├── knn_titanic_comparison.ipynb       # KNN, LR, Random Forest comparison on Titanic
-│   ├── decision_tree_iris.ipynb           # Decision Tree with visualization on Iris
-│   ├── naive_bayes_iris.ipynb             # Gaussian Naive Bayes on Iris
-│   ├── model_comparison_iris.ipynb        # KNN vs LR vs DT comparison on Iris
-│   ├── bias_variance_tradeoff.ipynb       # Bias-Variance tradeoff demo with KNN
-│   └── hyperparameter_search_iris.ipynb   # GridSearchCV / RandomizedSearchCV on Iris
-│
-├── 04_clustering/
-│   └── kmeans_clustering.ipynb            # K-Means on synthetic data + Iris dataset
-│
-├── 05_image_classification/
-│   ├── fruit_classification_lr_knn_dt_rf.ipynb    # LR, KNN, DT, RF + GridSearch on Fruits
-│   ├── fruit_classification_knn.ipynb             # KNN on raw Fruit image features
-│   ├── fruit_classification_lr_from_zip.ipynb     # LR on Fruits (loaded from zip archive)
-│   ├── fruit_classification_lr_cv2.ipynb          # LR + RandomizedSearchCV on Fruits (cv2)
-│   ├── fruit_classification_lr_randomsearch.ipynb # LR + GridSearch/RandomSearch on Fruits
-│   └── Fruits/
-│       ├── train/  (Apple_train/, Mango_train/)
-│       └── test/   (Apple_test/,  Mango_test/)
-│
-├── 06_statistics/
-│   └── sampling_regression_tips.ipynb     # Random sampling, CLT, Linear Regression on Tips dataset
-│
-├── 07_assignments/
-│   ├── assignment_1_wine_quality/
-│   │   ├── assignment_1_wine_quality.ipynb  # Full Wine Quality classification analysis
-│   │   └── data/wine_quality.csv
-│   │
-│   ├── assignment_2_house_price/
-│   │   ├── assignment_2_house_price.ipynb   # House Price Prediction (Linear Regression)
-│   │   ├── app.py                           # Streamlit web app
-│   │   ├── house_price_model.pkl
-│   │   ├── scaler.pkl
-│   │   └── data/house_price_india.csv
-│   │
-│   ├── assignment_2_student_performance/
-│   │   ├── assignment_2_student_performance.ipynb  # Student Pass/Fail Prediction
-│   │   ├── app.py                                  # Streamlit web app
-│   │   ├── student_model.pkl
-│   │   ├── scaler.pkl
-│   │   └── data/students_performance.csv
-│   │
-│   └── assignment_3_image_classification/
-│       ├── assignment_3_image_classification.ipynb  # Crack Image Detection (LR on images)
-│       ├── app.py                                   # Streamlit web app
-│       └── crack_model.pkl
-│
-├── 08_eda/
-│   ├── eda_wine_quality.ipynb                    # EDA on Wine Quality dataset
-│   ├── eda_student_performance.ipynb             # EDA on student dataset
-│   └── eda_student_performance_questions.ipynb   # Structured Q&A EDA on StudentsPerformance
-│
-├── _scratch/                   # Archive of scratch files and duplicates (not for review)
-└── README.md
-```
+Each topic folder has the slides for the theory and the notebooks that put it into practice, so you can read first and then code.
 
 ---
 
-## Tech Stack
+## Learning Path
 
-- **Python 3.x**
-- **scikit-learn** — ML models, GridSearchCV, RandomizedSearchCV
-- **pandas / numpy** — data manipulation
-- **matplotlib / seaborn** — visualization
-- **OpenCV (cv2)** — image processing
-- **Streamlit** — web apps for model deployment
-- **Jupyter Notebook** — all practicals
+| # | Topic | Theory | Practice | What you'll learn |
+|---|-------|:------:|:--------:|-------------------|
+| 01 | [Introduction to ML](01-introduction/) | ✅ | — | What ML is, types of learning, ML workflow |
+| 02 | [Data Preprocessing & EDA](02-data-preprocessing-and-eda/) | — | 5 notebooks | Cleaning messy data, exploratory analysis, sampling & CLT |
+| 03 | [Supervised Learning](03-supervised-learning/) | ✅ | 5 notebooks | Classification, KNN, Naive Bayes, regularization, bias–variance |
+| 04 | [Regression](04-regression/) | ✅ | 4 notebooks | Linear & logistic regression, sigmoid, evaluation |
+| 05 | [Decision Trees](05-decision-trees/) | ✅ | 1 notebook | Splitting, entropy / Gini, pruning, tree visualization |
+| 06 | [Random Forest & Naive Bayes](06-random-forest/) | ✅ | — | Ensembles, bagging, Bayes' theorem |
+| 07 | [Hyperparameter Tuning](07-hyperparameter-tuning/) | ✅ | 1 notebook | GridSearchCV, RandomizedSearchCV, cross-validation |
+| 08 | [Model Evaluation](08-model-evaluation/) | ✅ | — | Overfitting / underfitting, elbow method, silhouette score |
+| 09 | [Unsupervised Learning](09-unsupervised-learning/) | ✅ | 1 notebook | Clustering, K-Means step by step |
+| 10 | [Association Rules](10-association-rules/) | ✅ | — | Support, confidence, lift, Apriori, FP-Growth |
+| 11 | [Dimensionality Reduction](11-dimensionality-reduction/) | ✅ | — | PCA (worked example), t-SNE, feature selection vs extraction |
+| 12 | [Image Classification](12-image-classification/) | — | 5 notebooks | Turning images into features, LR / KNN / DT / RF on images |
+
+**Then:** build something real in [Projects](projects/), and test yourself with the [Practice Questions](practice/).
 
 ---
 
-## Running the Streamlit Apps
+## Projects
 
-Each assignment subfolder contains an `app.py`. To run:
-
-```bash
-cd 07_assignments/assignment_2_house_price
-streamlit run app.py
-```
-
-> Ensure the `.pkl` model files are present in the same directory before running.
+| Project | Type | Model | Web app |
+|---------|------|-------|:-------:|
+| [Wine Quality Analysis](projects/01-wine-quality-analysis/) | Classification | Multiple models compared | — |
+| [House Price Prediction](projects/02-house-price-prediction/) | Regression | Linear Regression | Streamlit |
+| [Student Performance Prediction](projects/03-student-performance-prediction/) | Classification | Pass / Fail classifier | Streamlit |
+| [Surface Crack Detection](projects/04-crack-detection/) | Image classification | Logistic Regression on pixels | Streamlit |
 
 ---
 
 ## Algorithms Covered
 
-| Algorithm | Location |
-|---|---|
-| Linear Regression | `02_regression/`, `07_assignments/` |
-| Logistic Regression | `02_regression/`, `05_image_classification/` |
-| K-Nearest Neighbours (KNN) | `03_classification/`, `05_image_classification/` |
-| Decision Tree | `03_classification/`, `05_image_classification/` |
-| Random Forest | `03_classification/`, `05_image_classification/` |
-| Gaussian Naive Bayes | `03_classification/` |
-| K-Means Clustering | `04_clustering/` |
-| GridSearchCV / RandomizedSearchCV | `03_classification/`, `05_image_classification/` |
-| Bias-Variance Analysis | `03_classification/` |
-| Image Classification (CV2 + sklearn) | `05_image_classification/`, `07_assignments/` |
-| Sampling Theory / CLT | `06_statistics/` |
+| Algorithm | Where |
+|-----------|-------|
+| Linear Regression | [04-regression](04-regression/), [projects](projects/02-house-price-prediction/) |
+| Logistic Regression | [04-regression](04-regression/), [12-image-classification](12-image-classification/), [crack detection](projects/04-crack-detection/) |
+| K-Nearest Neighbours | [03-supervised-learning](03-supervised-learning/), [12-image-classification](12-image-classification/) |
+| Naive Bayes | [03-supervised-learning](03-supervised-learning/), [06-random-forest](06-random-forest/) |
+| Decision Tree | [05-decision-trees](05-decision-trees/), [12-image-classification](12-image-classification/) |
+| Random Forest | [06-random-forest](06-random-forest/), [03-supervised-learning](03-supervised-learning/) |
+| K-Means Clustering | [09-unsupervised-learning](09-unsupervised-learning/) |
+| Apriori / FP-Growth | [10-association-rules](10-association-rules/) |
+| PCA / t-SNE | [11-dimensionality-reduction](11-dimensionality-reduction/) |
+| GridSearchCV / RandomizedSearchCV | [07-hyperparameter-tuning](07-hyperparameter-tuning/), [12-image-classification](12-image-classification/) |
+
+---
+
+## Getting Started
+
+```bash
+git clone https://github.com/narayann08/ML-algorithms.git
+cd ML-algorithms
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Notebooks read data from the shared [`datasets/`](datasets/) folder using relative paths, so run them from inside their own folder (Jupyter does this by default).
+
+Some image datasets are too large for GitHub. See [`datasets/README.md`](datasets/README.md) for where to download them and where to put them.
+
+### Running a Streamlit app
+
+```bash
+cd projects/02-house-price-prediction
+streamlit run app.py
+```
+
+---
+
+## Repository Structure
+
+```
+ML-algorithms/
+├── 01-introduction/ … 12-image-classification/   # topic folders: slides (PDF) + notebooks
+├── projects/          # end-to-end projects, three with Streamlit apps
+├── practice/          # theory questions and assignments
+├── datasets/          # all CSV / Excel data used by the notebooks
+└── requirements.txt
+```
+
+## Tech Stack
+
+Python · Jupyter · pandas · NumPy · scikit-learn · SciPy · Matplotlib · Seaborn · OpenCV · Pillow · Streamlit
