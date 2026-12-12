@@ -1,22 +1,28 @@
-﻿# Python cache
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 
-# Jupyter checkpoints
+# Jupyter
 .ipynb_checkpoints/
 .virtual_documents/
 
-# Scratch / draft files
-_scratch/
+# Virtual environments
+venv/
+.venv/
+env/
 
-# VS Code / IDE
+# IDE
 .vscode/
 .idea/
 
 # OS files
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Large image dataset - download separately
-05_image_classification/Fruits/
+# Large image datasets - download separately (see datasets/README.md)
+datasets/Fruits/
+datasets/Fruits.zip
+datasets/crack-images/
+datasets/PetImages/
