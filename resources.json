@@ -1,0 +1,200 @@
+{
+  "title": "Machine Learning Resources",
+  "description": "Theory slides, hands-on notebooks, datasets and projects for learning Machine Learning step by step.",
+  "repo": "narayann08/ML-algorithms",
+  "branch": "main",
+  "topics": [
+    {
+      "id": "introduction",
+      "order": 1,
+      "title": "Introduction to Machine Learning",
+      "summary": "What ML is, how it differs from traditional programming, and the main types of learning.",
+      "level": "Beginner",
+      "folder": "01-introduction",
+      "slides": "01-introduction/introduction-to-machine-learning.pdf",
+      "notebooks": []
+    },
+    {
+      "id": "data-preprocessing-and-eda",
+      "order": 2,
+      "title": "Data Preprocessing & EDA",
+      "summary": "Cleaning messy real-world data, exploratory analysis, sampling and the Central Limit Theorem.",
+      "level": "Beginner",
+      "folder": "02-data-preprocessing-and-eda",
+      "slides": null,
+      "notebooks": [
+        { "title": "Data cleaning: sales, hospital & invoices", "path": "02-data-preprocessing-and-eda/01_data_cleaning_sales_hospital_invoices.ipynb" },
+        { "title": "EDA: Wine Quality", "path": "02-data-preprocessing-and-eda/02_eda_wine_quality.ipynb" },
+        { "title": "EDA: Student Performance", "path": "02-data-preprocessing-and-eda/03_eda_student_performance.ipynb" },
+        { "title": "Question-driven EDA", "path": "02-data-preprocessing-and-eda/04_eda_student_performance_questions.ipynb" },
+        { "title": "Sampling & CLT (Tips)", "path": "02-data-preprocessing-and-eda/05_sampling_and_clt_tips.ipynb" }
+      ]
+    },
+    {
+      "id": "supervised-learning",
+      "order": 3,
+      "title": "Supervised Learning",
+      "summary": "Classification, KNN, Naive Bayes, regularization and the bias-variance trade-off.",
+      "level": "Beginner",
+      "folder": "03-supervised-learning",
+      "slides": "03-supervised-learning/supervised-learning-algorithms.pdf",
+      "notebooks": [
+        { "title": "KNN on Iris", "path": "03-supervised-learning/01_knn_iris.ipynb" },
+        { "title": "Naive Bayes on Iris", "path": "03-supervised-learning/02_naive_bayes_iris.ipynb" },
+        { "title": "Model comparison on Iris", "path": "03-supervised-learning/03_model_comparison_iris.ipynb" },
+        { "title": "Model comparison on Titanic", "path": "03-supervised-learning/04_model_comparison_titanic.ipynb" },
+        { "title": "Bias-variance trade-off", "path": "03-supervised-learning/05_bias_variance_tradeoff.ipynb" }
+      ]
+    },
+    {
+      "id": "regression",
+      "order": 4,
+      "title": "Regression",
+      "summary": "Linear regression for numbers, logistic regression for classes, with step-by-step math.",
+      "level": "Beginner",
+      "folder": "04-regression",
+      "slides": "04-regression/regression.pdf",
+      "notebooks": [
+        { "title": "Linear Regression: Wine Quality", "path": "04-regression/01_linear_regression_wine_quality.ipynb" },
+        { "title": "Logistic Regression: Iris (binary)", "path": "04-regression/02_logistic_regression_iris_binary.ipynb" },
+        { "title": "Logistic Regression: Iris (extended)", "path": "04-regression/03_logistic_regression_iris_extended.ipynb" },
+        { "title": "Logistic Regression: Titanic", "path": "04-regression/04_logistic_regression_titanic.ipynb" }
+      ]
+    },
+    {
+      "id": "decision-trees",
+      "order": 5,
+      "title": "Decision Trees",
+      "summary": "Splitting, pruning and visualizing an interpretable tree-based model.",
+      "level": "Intermediate",
+      "folder": "05-decision-trees",
+      "slides": "05-decision-trees/decision-tree-classification.pdf",
+      "notebooks": [
+        { "title": "Decision Tree on Iris", "path": "05-decision-trees/01_decision_tree_iris.ipynb" }
+      ]
+    },
+    {
+      "id": "random-forest",
+      "order": 6,
+      "title": "Random Forest & Naive Bayes",
+      "summary": "Ensembles of trees, and Bayes' theorem with a worked example.",
+      "level": "Intermediate",
+      "folder": "06-random-forest",
+      "slides": "06-random-forest/random-forest.pdf",
+      "notebooks": []
+    },
+    {
+      "id": "hyperparameter-tuning",
+      "order": 7,
+      "title": "Hyperparameter Tuning",
+      "summary": "GridSearchCV, RandomizedSearchCV and cross-validation.",
+      "level": "Intermediate",
+      "folder": "07-hyperparameter-tuning",
+      "slides": "07-hyperparameter-tuning/randomized-search-cv.pdf",
+      "notebooks": [
+        { "title": "Grid & Random Search on Iris", "path": "07-hyperparameter-tuning/01_grid_and_random_search_iris.ipynb" }
+      ]
+    },
+    {
+      "id": "model-evaluation",
+      "order": 8,
+      "title": "Model Evaluation",
+      "summary": "Overfitting vs underfitting, the elbow method, silhouette score and cross-validation.",
+      "level": "Intermediate",
+      "folder": "08-model-evaluation",
+      "slides": "08-model-evaluation/model-evaluation.pdf",
+      "notebooks": []
+    },
+    {
+      "id": "unsupervised-learning",
+      "order": 9,
+      "title": "Unsupervised Learning",
+      "summary": "Finding structure in unlabelled data: clustering and K-Means step by step.",
+      "level": "Intermediate",
+      "folder": "09-unsupervised-learning",
+      "slides": "09-unsupervised-learning/unsupervised-learning.pdf",
+      "notebooks": [
+        { "title": "K-Means Clustering", "path": "09-unsupervised-learning/01_kmeans_clustering.ipynb" }
+      ]
+    },
+    {
+      "id": "association-rules",
+      "order": 10,
+      "title": "Association Rules",
+      "summary": "Support, confidence, lift, Apriori and FP-Growth with worked examples.",
+      "level": "Intermediate",
+      "folder": "10-association-rules",
+      "slides": "10-association-rules/association-rule-learning.pdf",
+      "notebooks": []
+    },
+    {
+      "id": "dimensionality-reduction",
+      "order": 11,
+      "title": "Dimensionality Reduction",
+      "summary": "PCA worked by hand, t-SNE, and feature selection vs extraction.",
+      "level": "Advanced",
+      "folder": "11-dimensionality-reduction",
+      "slides": "11-dimensionality-reduction/dimensionality-reduction.pdf",
+      "notebooks": []
+    },
+    {
+      "id": "image-classification",
+      "order": 12,
+      "title": "Image Classification",
+      "summary": "Turning images into features and classifying them with classical ML models.",
+      "level": "Advanced",
+      "folder": "12-image-classification",
+      "slides": null,
+      "notebooks": [
+        { "title": "Fruits: KNN", "path": "12-image-classification/01_fruits_knn.ipynb" },
+        { "title": "Fruits: Logistic Regression (OpenCV)", "path": "12-image-classification/02_fruits_logistic_regression_cv2.ipynb" },
+        { "title": "Fruits: Logistic Regression from zip", "path": "12-image-classification/03_fruits_logistic_regression_from_zip.ipynb" },
+        { "title": "Fruits: Grid & Random Search", "path": "12-image-classification/04_fruits_lr_grid_random_search.ipynb" },
+        { "title": "Fruits: LR vs KNN vs DT vs RF", "path": "12-image-classification/05_fruits_lr_knn_dt_rf_comparison.ipynb" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "wine-quality-analysis",
+      "title": "Wine Quality Analysis",
+      "summary": "Full EDA and model comparison to predict wine quality.",
+      "folder": "projects/01-wine-quality-analysis",
+      "notebook": "projects/01-wine-quality-analysis/wine_quality_analysis.ipynb",
+      "tags": ["Classification", "EDA"],
+      "hasApp": false
+    },
+    {
+      "id": "house-price-prediction",
+      "title": "House Price Prediction",
+      "summary": "Linear Regression model served through a Streamlit web app.",
+      "folder": "projects/02-house-price-prediction",
+      "notebook": "projects/02-house-price-prediction/house_price_prediction.ipynb",
+      "tags": ["Regression", "Streamlit"],
+      "hasApp": true
+    },
+    {
+      "id": "student-performance-prediction",
+      "title": "Student Performance Prediction",
+      "summary": "Pass / fail classifier served through a Streamlit web app.",
+      "folder": "projects/03-student-performance-prediction",
+      "notebook": "projects/03-student-performance-prediction/student_performance_prediction.ipynb",
+      "tags": ["Classification", "Streamlit"],
+      "hasApp": true
+    },
+    {
+      "id": "crack-detection",
+      "title": "Surface Crack Detection",
+      "summary": "Image classifier that detects cracks, with an upload-and-predict Streamlit app.",
+      "folder": "projects/04-crack-detection",
+      "notebook": "projects/04-crack-detection/crack_detection.ipynb",
+      "tags": ["Computer Vision", "Streamlit"],
+      "hasApp": true
+    }
+  ],
+  "practice": [
+    { "title": "Practice Theory Questions", "path": "practice/practice-theory-questions.pdf" },
+    { "title": "Theory Assignment 1", "path": "practice/theory-assignment-1.pdf" },
+    { "title": "Theory Assignment 2", "path": "practice/theory-assignment-2.pdf" }
+  ]
+}
