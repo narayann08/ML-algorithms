@@ -15,4 +15,4 @@ if st.button("Predict Price"):
     x = np.array([[area, bedrooms, year]])
     x_scaled = scaler.transform(x)
     prediction = model.predict(x_scaled)
-    st.success(f"Predicted Price: {prediction[0]:,.2f}")vs
+    st.success(f"Predicted Price: {prediction[0]:,.2f}")
